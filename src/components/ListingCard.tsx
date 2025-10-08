@@ -50,7 +50,7 @@ export const ListingCard: FC<ListingCardProps> = ({
           </span>
         )}
         <button
-          className="absolute top-3 right-3 bg-white/90 hover:bg-white text-gray-800 rounded-full p-2 shadow"
+          className="absolute top-3 right-3 bg-white/90 hover:bg-white text-gray-800 rounded-full p-2 shadow cursor-pointer"
           aria-label="Yêu thích"
         >
           <IconHeart filled={favorite} />
