@@ -43,7 +43,7 @@ const IconChevronDown = () => (
 
 export default function HeroSearch({
 	backgroundImage =
-		"src/assets/background.png",
+		"/background.png",
 	tabs = ['Mua', 'Thuê', 'Kết nối bạn ở ghép', 'Thương mại'],
 	activeTabDefault = 'Thuê',
 	trending = ['S7.02', 'S10.01', 'Masteri', 'Origami', 'Rainbow'],

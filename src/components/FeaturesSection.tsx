@@ -6,7 +6,7 @@ export default function FeaturesSection() {
       {/* 1. VNPay */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-12">
         <div className="order-1">
-          <img src="/src/assets/vnpay.svg" alt="VNPay" className="w-full max-w-[420px] md:max-w-[480px]" />
+          <img src="/vnpay.svg" alt="VNPay" className="w-full max-w-[420px] md:max-w-[480px]" />
         </div>
         <div className="order-2">
           <h3 className="font-semibold text-[16px] md:text-[18px] mb-2">Thanh toán an toàn với VNPay</h3>
@@ -27,14 +27,14 @@ export default function FeaturesSection() {
           </p>
         </div>
         <div className="order-1 md:order-2">
-          <img src="/src/assets/contract.svg" alt="Contract" className="w-full max-w-[420px] md:max-w-[480px] ml-auto" />
+          <img src="/contract.svg" alt="Contract" className="w-full max-w-[420px] md:max-w-[480px] ml-auto" />
         </div>
       </div>
 
       {/* 3. Hỗ trợ khách hàng 24/7 */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div className="order-1">
-          <img src="/src/assets/service.svg" alt="Service 24/7" className="w-full max-w-[420px] md:max-w-[480px]" />
+          <img src="/service.svg" alt="Service 24/7" className="w-full max-w-[420px] md:max-w-[480px]" />
         </div>
         <div className="order-2">
           <h3 className="font-semibold text-[16px] md:text-[18px] mb-2">Hỗ trợ khách hàng 24/7</h3>
