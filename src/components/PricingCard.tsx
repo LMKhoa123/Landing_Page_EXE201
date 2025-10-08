@@ -63,7 +63,7 @@ export default function PricingCard({
   </ul>
 
   <button
-    className={`mt-8 w-full rounded-full font-semibold py-3 shadow ${
+    className={`mt-8 w-full rounded-full font-semibold py-3 shadow cursor-pointer ${
       highlighted
         ? 'bg-yellow-400 text-black hover:brightness-105'
         : 'border border-yellow-400 text-yellow-500 hover:bg-yellow-50'

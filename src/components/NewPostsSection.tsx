@@ -44,7 +44,7 @@ export default function NewPostsSection() {
     <section className="max-w-[1200px] mx-auto px-5 py-10">
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-[22px] md:text-[24px] font-bold">Bài đăng mới</h2>
-        <button className="text-sm font-semibold text-gray-600 hover:text-gray-900">Xem tất cả</button>
+        <button className="text-sm font-semibold text-gray-600 hover:text-gray-900 cursor-pointer">Xem tất cả</button>
       </div>
 
       <div className="grid gap-6 md:gap-7 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">

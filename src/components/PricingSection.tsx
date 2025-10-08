@@ -3,7 +3,7 @@ import PricingCard from './PricingCard'
 export default function PricingSection() {
   return (
     <section className="max-w-[960px] mx-auto px-5 py-12">
-      <h2 className="text-[20px] md:text-[22px] font-bold mb-6">Các Gói Dịch Vụ</h2>
+      <h2 className="text-[20px] md:text-[22px] font-bold mb-6" data-section="pricing">Các Gói Dịch Vụ</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
         {/* Row 1 */}
