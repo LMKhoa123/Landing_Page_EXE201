@@ -2,7 +2,7 @@ import ListingCard from './ListingCard'
 
 const listings = [
   {
-    image: '/src/assets/1.png',
+    image: '/1.png',
     title: 'The Origami, S10.01 20.08',
     meta: '2 pn+2wc | Đầy đủ nội thất | Điều khoản linh hoạt',
     price: '6.500.000 VND',
@@ -11,7 +11,7 @@ const listings = [
     ekyc: true,
   },
   {
-    image: '/src/assets/2.png',
+    image: '/2.png',
     title: 'The Rainbow, S7.02 22.22',
     meta: '3pn+ 2wc | Đầy đủ nội thất | Điều khoản linh hoạt',
     price: '9.000.000 VND',
@@ -20,7 +20,7 @@ const listings = [
     ekyc: true,
   },
   {
-    image: '/src/assets/3.png',
+    image: '/3.png',
     title: 'The Rainbow, S7.01 20.01',
     meta: '1pn+ 1wc | Đầy đủ nội thất',
     price: '5.500.000 VND',
@@ -29,7 +29,7 @@ const listings = [
     ekyc: true,
   },
   {
-    image: '/src/assets/4.png',
+    image: '/4.png',
     title: 'The Origami, S10.02 21.18',
     meta: '2pn+ 1wc | Đầy đủ nội thất',
     price: '6.000.000 VND',

@@ -2,7 +2,7 @@ import ReviewCard from './ReviewCard'
 
 const reviews = [
   {
-    avatar: '/src/assets/avatar_1.png',
+    avatar: '/avatar_1.png',
     name: 'Nguyễn Thị Lan',
     role: 'Sinh viên',
     title: 'Nơi lý tưởng để gọi là nhà khi đang học tập',
@@ -10,7 +10,7 @@ const reviews = [
       'Là một sinh viên, tôi cảm một nơi ở an toàn và gần cả phải chăng khi theo học tại trường đại học. V‑Living đã giúp tôi dễ dàng tìm được một phòng phù hợp với ngân sách của mình và gần trường học.',
   },
   {
-    avatar: '/src/assets/avatar_2.png',
+    avatar: '/avatar_2.png',
     name: 'Trần Văn Đức',
     role: 'Bác sĩ',
     title: 'Kết nối người thuê nhà hiệu quả và đáng tin cậy',
@@ -18,7 +18,7 @@ const reviews = [
       'Chúng tôi đang tìm kiếm một nơi ở rộng rãi và thoải mái cho cả gia đình, và RentBro đã giúp chúng tôi tìm được ngôi nhà hoàn hảo. Nền tảng này rất dễ sử dụng, cho phép chúng tôi lọc theo nhu cầu của mình và tìm thấy một ngôi nhà phù hợp nhanh chóng.',
   },
   {
-    avatar: '/src/assets/avatar_3.png',
+    avatar: '/avatar_3.png',
     name: 'Lê Minh Tuấn',
     role: 'Giáo viên',
     title: 'Kết nối người thuê nhà hiệu quả và đáng tin cậy',
@@ -26,7 +26,7 @@ const reviews = [
       'Với một chủ nhà, tôi đang tìm kiếm một nền tảng có thể giúp tôi tìm được người thuê nhà đáng tin cậy một cách nhanh chóng. RentBro đã làm đúng điều này. Tôi đã cho thuê nhà của mình nhiều lần thông qua nền tảng này và luôn có những trải nghiệm tuyệt vời.',
   },
   {
-    avatar: '/src/assets/avatar_4.png',
+    avatar: '/avatar_4.png',
     name: 'Võ Tấn Sơn',
     role: 'Kế toán',
     title: 'Một sự tiện lợi trong cuộc sống',
